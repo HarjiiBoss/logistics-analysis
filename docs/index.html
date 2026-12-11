@@ -4,17 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Taofeek Salami — Logistics Operations Performance Analysis</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wght@700;800;900&family=DM+Mono:wght@300;400;500&family=Public+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
   <style>
     :root {
       --bg: #0d0f14;
       --surface: #13161e;
       --surface2: #1a1e28;
       --border: #252a38;
-      --accent: #c8a96e;
+      --accent: #D4AF37;
       --accent2: #7eb8c9;
       --text: #e8e4dc;
-      --muted: #7a7f8e;
+      --muted: #8a8f9e;
       --green: #6dbf8a;
       --red: #e07b6a;
       --purple: #b48ecf;
@@ -26,7 +26,7 @@
     body {
       background: var(--bg);
       color: var(--text);
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Public Sans', sans-serif;
       font-weight: 300;
       line-height: 1.7;
       overflow-x: hidden;
@@ -54,20 +54,10 @@
       z-index: 1;
     }
 
-    header::after {
-      content: '';
-      position: absolute;
-      top: -10%;
-      right: -5%;
-      width: 700px;
-      height: 700px;
-      background: radial-gradient(circle, rgba(126,184,201,0.08) 0%, transparent 70%);
-      pointer-events: none;
-    }
 
     .hero-tag {
       font-family: 'DM Mono', monospace;
-      font-size: 0.65rem;
+      font-size: 0.8rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--accent);
@@ -76,7 +66,7 @@
     }
 
     h1 {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: clamp(2.5rem, 5vw, 5rem);
       font-weight: 900;
       line-height: 1.05;
@@ -99,7 +89,7 @@
 
     .meta-label {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--muted);
@@ -130,7 +120,7 @@
 
     .badge {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       font-weight: 500;
       letter-spacing: 0.1em;
       text-transform: uppercase;
@@ -141,7 +131,7 @@
 
     .badge-python  { color: var(--accent2); border-color: rgba(126,184,201,0.3); background: rgba(126,184,201,0.07); }
     .badge-tableau { color: #e8a87c;        border-color: rgba(232,168,124,0.3); background: rgba(232,168,124,0.07); }
-    .badge-pandas  { color: var(--accent);  border-color: rgba(200,169,110,0.3); background: rgba(200,169,110,0.07); }
+    .badge-pandas  { color: var(--accent);  border-color: rgba(212,175,55,0.3); background: rgba(212,175,55,0.07); }
     .badge-complete{ color: var(--green);   border-color: rgba(109,191,138,0.3); background: rgba(109,191,138,0.07); }
 
     .hero-links {
@@ -153,7 +143,7 @@
 
     .hero-link {
       font-family: 'DM Mono', monospace;
-      font-size: 0.75rem;
+      font-size: 0.8rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--muted);
@@ -172,7 +162,7 @@
       bottom: 2.5rem;
       left: 8vw;
       font-family: 'DM Mono', monospace;
-      font-size: 0.65rem;
+      font-size: 0.8rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--muted);
@@ -196,7 +186,7 @@
 
     .section-label {
       font-family: 'DM Mono', monospace;
-      font-size: 0.65rem;
+      font-size: 0.8rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--accent);
@@ -204,7 +194,7 @@
     }
 
     h2 {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: clamp(1.8rem, 3vw, 2.8rem);
       font-weight: 700;
       margin-bottom: 2rem;
@@ -231,14 +221,14 @@
 
     .kpi-label {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--muted);
     }
 
     .kpi-value {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1.8rem;
       font-weight: 900;
       color: var(--accent);
@@ -250,7 +240,7 @@
 
     .kpi-context {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       color: var(--muted);
     }
 
@@ -271,7 +261,7 @@
 
     .dashboard-caption {
       font-family: 'DM Mono', monospace;
-      font-size: 0.65rem;
+      font-size: 0.8rem;
       letter-spacing: 0.1em;
       color: var(--muted);
       text-align: center;
@@ -317,14 +307,14 @@
 
     .finding-category {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--accent);
     }
 
     .finding-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1.1rem;
       font-weight: 700;
       color: var(--text);
@@ -341,7 +331,7 @@
     .finding-body .danger { color: var(--red); font-weight: 500; }
 
     .finding-number {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 2.5rem;
       font-weight: 900;
       color: var(--border);
@@ -376,7 +366,7 @@
     }
 
     .insight-number {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 2rem;
       font-weight: 900;
       color: var(--accent);
@@ -385,14 +375,14 @@
 
     .insight-category {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--muted);
     }
 
     .insight-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1rem;
       font-weight: 700;
       color: var(--text);
@@ -431,14 +421,14 @@
 
     .process-phase {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--accent);
     }
 
     .process-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1rem;
       font-weight: 700;
       color: var(--text);
@@ -454,7 +444,7 @@
     .deliverable-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 3px solid var(--accent2);
+      border: 1px solid var(--accent2);
       padding: 2rem;
       display: flex;
       align-items: flex-start;
@@ -470,7 +460,7 @@
     .deliverable-card:hover { background: var(--surface2); }
 
     .deliverable-icon {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 2.5rem;
       font-weight: 900;
       color: var(--accent2);
@@ -481,7 +471,7 @@
 
     .deliverable-label {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--accent2);
@@ -489,7 +479,7 @@
     }
 
     .deliverable-title {
-      font-family: 'Playfair Display', serif;
+      font-family: 'Anybody', sans-serif;
       font-size: 1.1rem;
       font-weight: 700;
       color: var(--text);
@@ -505,7 +495,7 @@
 
     .deliverable-link {
       font-family: 'DM Mono', monospace;
-      font-size: 0.7rem;
+      font-size: 0.8rem;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--accent2);
@@ -522,14 +512,14 @@
     .data-note {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 3px solid var(--red);
+      border: 1px solid var(--red);
       padding: 1.5rem 2rem;
       margin-top: 2rem;
     }
 
     .data-note-label {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--red);
@@ -546,14 +536,14 @@
     .programme-note {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 3px solid var(--green);
+      border: 1px solid var(--green);
       padding: 1.5rem 2rem;
       margin-top: 2.5rem;
     }
 
     .programme-note-label {
       font-family: 'DM Mono', monospace;
-      font-size: 0.6rem;
+      font-size: 0.8rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
       color: var(--green);
@@ -579,12 +569,12 @@
       z-index: 1;
     }
 
-    .footer-name { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--accent); }
+    .footer-name { font-family: 'Anybody', sans-serif; font-size: 1rem; color: var(--accent); }
     .footer-links { display: flex; gap: 1.5rem; }
 
     .footer-link {
       font-family: 'DM Mono', monospace;
-      font-size: 0.65rem;
+      font-size: 0.8rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--muted);
@@ -606,13 +596,25 @@
     @media (max-width: 640px) {
       .insight-item { grid-template-columns: 1fr; gap: 1rem; }
     }
+  
+    /* Accessibility (audit items 1, 2, 3) */
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    /* 44px tap area without changing how the links look */
+    .hero-link, .filter-btn, .programme-link, .footer-link, .deliverable-link { min-height: 44px; display: inline-flex; align-items: center; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  
+    /* Type and layout (audit items 9, 12) */
+    h1, h2 { font-weight: 900; letter-spacing: -0.01em; }
+    .tool-line { font-size: 0.95rem; color: var(--muted); margin: 1.2rem 0 0; max-width: 60ch; }
   </style>
 </head>
 <body>
 
 <!-- ═══ HERO ═══ -->
 <header>
-  <div class="hero-tag">Python · Pandas · Tableau · 85,000+ Trip Records</div>
   <h1>Logistics<br/><span class="accent">Operations</span><br/>Performance Analysis</h1>
 
   <div class="hero-meta">
@@ -656,7 +658,6 @@
 
   <!-- ═══ PERFORMANCE SNAPSHOT ═══ -->
   <section>
-    <div class="section-label reveal">Performance Snapshot</div>
     <h2 class="reveal">Key Metrics at a Glance</h2>
 
     <div class="kpi-grid reveal">
@@ -695,7 +696,6 @@
 
   <!-- ═══ DASHBOARD ═══ -->
   <section>
-    <div class="section-label reveal">Interactive Dashboard</div>
     <h2 class="reveal">Built in Tableau Public</h2>
     <div class="dashboard-wrap reveal">
       <img src="https://raw.githubusercontent.com/HarjiiBoss/logistics-analysis/main/dashboard/dashboard_preview.png" alt="Logistics Operations Fleet Dashboard" />
@@ -720,7 +720,6 @@
 
   <!-- ═══ KEY FINDINGS ═══ -->
   <section>
-    <div class="section-label reveal">Analysis</div>
     <h2 class="reveal">What the Data Reveals</h2>
 
     <div class="findings-grid reveal">
@@ -777,7 +776,6 @@
 
   <!-- ═══ INSIGHTS ═══ -->
   <section>
-    <div class="section-label reveal">Business Insights</div>
     <h2 class="reveal">Structured Analytical Insights</h2>
 
     <div class="insights-list reveal">
@@ -831,7 +829,6 @@
 
   <!-- ═══ PROCESS ═══ -->
   <section>
-    <div class="section-label reveal">Methodology</div>
     <h2 class="reveal">3-Notebook Analytical Pipeline</h2>
 
     <div class="process-grid reveal">
